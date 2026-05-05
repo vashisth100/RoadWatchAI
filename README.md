@@ -191,5 +191,3 @@ recency_factor:   decays over 30 days (newer = higher risk)
 7. Click **📊 Analytics** → view trend charts, filters, danger zones
 
 ---
-
-*Built for hackathon demo. Production deployment would add auth, real YOLO weights, and Google Maps integration.*
