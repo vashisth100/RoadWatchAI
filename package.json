@@ -1,0 +1,13 @@
+{
+  "name": "roadwatch-ai",
+  "version": "1.0.0",
+  "description": "RoadWatch AI – Smart Road Intelligence System",
+  "private": true,
+  "scripts": {
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "seed": "cd backend && node src/seed.js",
+    "ai": "cd ai-service && python main.py"
+  }
+}
